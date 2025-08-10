@@ -1,0 +1,16 @@
+## Image Blur (Shared Memory Tiled)
+
+Learning objectives:
+- Use shared memory tiles with halo region for stencil operations.
+- Practice __syncthreads and boundary conditions.
+
+Difficulty: Medium
+
+Build:
+- make
+
+Run:
+- ./blur_shared &lt;width&gt; &lt;height&gt; &lt;kernel_radius&gt; &lt;block_dim&gt;
+
+Note:
+- This sample allocates a synthetic grayscale image and does not read/write files for simplicity.
